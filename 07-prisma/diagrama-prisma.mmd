@@ -1,0 +1,20 @@
+flowchart TD
+  classDef box fill:#fff,stroke:#333,stroke-width:1px,color:#000;
+  A["Records identified from:<br/>Databases (n = 435)<br/>Scopus: n = 401<br/>ScienceDirect: n = 34<br/>Registers (n = 0)"]
+  B["Records removed before screening:<br/>duplicates: n = 18<br/>automation_ineligible: n = 52"]
+  C["Records screened<br/>(n = 365)"]
+  D["Records excluded<br/>(n = 303)"]
+  E["Reports sought for retrieval<br/>(n = 62)"]
+  F["Reports not retrieved<br/>(n = 41)"]
+  G["Reports assessed for eligibility<br/>(n = 21)"]
+  H["Reports excluded:<br/>E2 no reporta una migracion realizada: n = 2"]
+  I["Studies included in review<br/>(n = 19)<br/>Reports of included studies<br/>(n = 19)"]
+  A --> B
+  A --> C
+  C --> D
+  C --> E
+  E --> F
+  E --> G
+  G --> H
+  G --> I
+  class A,B,C,D,E,F,G,H,I box;
