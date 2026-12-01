@@ -54,6 +54,6 @@ Todas las citas del texto tienen una entrada en la lista de referencias, y todas
 
 1. **Textos no recuperados (41 de 62).** Es la principal amenaza a la validez. Si el equipo consigue alguno de los PDF de `03-seleccion/textos-no-recuperados.csv` (por ejemplo, pidiéndolos a los autores en ResearchGate), se puede evaluar y añadir a la revisión. En ese caso hay que actualizar el conteo PRISMA y la síntesis.
 2. **Revisión humana.** El cribado, la elegibilidad y la extracción los hizo un modelo de lenguaje y no hubo doble revisión humana independiente. Así se declara en el artículo. Si el equipo verifica una muestra (por ejemplo, la hoja *Muestra_calibracion* y 3 a 5 estudios de la matriz de extracción), puede añadirlo a la sección 2.4 con el porcentaje de acuerdo real. No debe afirmarse una verificación que no se haya hecho.
-3. **Autoría.** Falta completar el nombre del cuarto integrante en la portada.
+3. **Autoría.** Resuelto: los cuatro integrantes figuran en la portada.
 4. **Registros originales.** En `02-busqueda/registros-originales/` hay que copiar los CSV y RIS exportados originalmente de Scopus y ScienceDirect. Los que están ahora se regeneraron desde la matriz.
 5. **Declaraciones.** Hay que confirmar que las de financiamiento y conflicto de intereses son correctas para el equipo.

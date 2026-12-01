@@ -1,6 +1,6 @@
 # Resultados empíricos y desafíos de la migración de arquitecturas monolíticas a microservicios: una revisión sistemática con PRISMA 2020
 
-Cristhian Mamani Cori, Iker Sierra Ruiz, Usher Halanocca Rojas, [Nombre del cuarto integrante]  
+Usher Halanocca Rojas, Cristhian Mamani Cori, Dayan Jahuira Pilco, Iker Sierra Ruiz  
 
 Escuela Profesional de Ingeniería de Sistemas, Universidad Privada de Tacna, Tacna, Perú  
 
