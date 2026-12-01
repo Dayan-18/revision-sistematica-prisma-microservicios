@@ -1,0 +1,4 @@
+| Source | Platform | Date run | Hits | Limits | Exact query |
+|---|---|---|---|---|---|
+| Scopus | Elsevier Scopus | 2026-11-27 | 401 | 2014-2026; luego filtros de la base: tipo (articulo, ponencia), idioma (ingles, espanol), area (Computer Science, Engineering) -> 352 | `TITLE-ABS-KEY ( ( monolith* OR legacy system* ) AND ( microservice* OR micro-service* ) AND ( migrat* OR decompos* OR refactor* OR re-architect* OR moderniz* ) AND ( empirical OR "case study" OR evaluat* OR performance OR maintainab* OR "lessons learned" OR challenge* ) ) AND PUBYEAR > 2013 AND PUBYEAR < 2027` |
+| ScienceDirect | Elsevier ScienceDirect | 2026-11-28 | 34 | 2014-2026; filtro Research articles -> 31 | `Title, abstract, keywords: ("monolith" OR "monolithic" OR "legacy system") AND ("microservice" OR "microservices") AND ("migration" OR "decomposition" OR "refactoring" OR "modernization")` |
