@@ -1,0 +1,22 @@
+﻿Tabla 2. Características de los estudios incluidos (n = 19)
+Estudio,Contexto,Dominio y sistema,Diseño,Estado de la migración,Calidad (0–5)
+Auer et al. (2021),Industria,Varios (encuesta). Sistemas de 52 profesionales con experiencia en microservicios,Encuesta por entrevistas (n = 52) y teoría fundamentada,Migraciones realizadas (autoinforme),Alta (5)
+Lin et al. (2026),Academia/investigación,Ciencia ambiental. Modelo científico de dispersión de contaminantes por bioturbación (pequeño),Caso único con experimento de carga antes/después,Completa (prueba de concepto),"Alta (4,5)"
+Yu et al. (2026),Industria,Salud (historia clínica electrónica). HCE de hospitales terciarios; .NET 4.0 y Oracle (>20 TB),"Caso único: evaluación estratégica de 3 meses, entrevistas y prueba de concepto",Parcial (prueba de concepto y hoja de ruta),"Alta (4,5)"
+Eldenk y Çetin (2025),Industria,Salud (clínicas y HCE). Plataforma web de Carbon Health,Caso único con análisis de 107 informes de incidentes (2020–2025),En curso (la mayoría de funciones sigue en el monolito),Alta (5)
+Bernsteiner et al. (2025),Academia/investigación,Comercio electrónico. Tienda web (componentes seleccionados),Caso único con prueba de carga antes/después,Parcial (prototipo),"Media (3,5)"
+Seiger y Malburg (2025),Academia/investigación,Manufactura (Industria 4.0). Sistema de control de una fábrica inteligente de aprendizaje (3.778 LoC),Caso único con análisis de código antes/después,Completa,"Alta (4,5)"
+Seo et al. (2024),Industria,No especificado (sistema empresarial). Sistema de aplicación on-premise,Caso único con métricas de operación,Completa,"Media (2,5)"
+Nogueira et al. (2024),Industria,"Varios (encuesta). Sistemas de 53 profesionales (77,4 % de Brasil)",Encuesta de métodos mixtos (n = 53),Migraciones realizadas (autoinforme),Alta (5)
+Aggarwal y Singh (2024),Academia/investigación,No especificado. Proyectos en tiempo real (10 aplicaciones),Experimento antes/después,Completa (proyectos de prueba),"Baja (1,5)"
+Faustino et al. (2024),Academia/investigación,Humanidades digitales. LdoD Archive en producción (25.862 LoC Java),Caso único con medición de esfuerzo y rendimiento por etapa,Completa,Alta (5)
+Fritzsch et al. (2023),Industria,"Sistemas ciberfísicos (manufactura, salud, movilidad, energía). 7 sistemas de Siemens AG",Estudio de caso con entrevistas (9 profesionales; se excluye la revisión rápida),En curso o realizadas,Alta (5)
+Huang et al. (2023),Academia/investigación,IoT (intercomunicador residencial). Intercomunicador inteligente embebido,Caso único con prueba de estrés antes/después,Completa,Alta (4)
+da Silva et al. (2022),Sector público,Administración tributaria. Sistema tributario de una secretaría de hacienda estatal (Brasil),Caso único con métricas antes/después,Completa para el sistema principal,"Alta (4,5)"
+Mazzara et al. (2021),Industria,Banca. FX Core de Danske Bank (sistema crítico de divisas),Caso único descriptivo (entrevistas e inspección de código),Completa,"Media (3,0)"
+Stranner et al. (2020),Industria,Automotriz (ERP). ERP de gran tamaño de la industria automotriz,Caso único con entrevistas a expertos,En curso,"Media (3,0)"
+Fritzsch et al. (2019),Industria,Varios (14 sistemas). 14 sistemas de 10 empresas en Alemania,Estudio cualitativo multicaso con 16 entrevistas,3 de 14 terminadas,Alta (5)
+da Silva et al. (2019),Academia/investigación,"Comercio electrónico / marketing. ePromo (cupones, PHP) y eShop (tienda, PHP/MySQL)",Estudio piloto y caso (informe de experiencia),Completa (dos sistemas),"Baja (2,0)"
+Zirkelbach et al. (2018),Academia/investigación,"Herramientas de software (visualización). ExplorViz, software de investigación de código abierto (Java/GWT)",Informe de experiencia,En curso,"Baja (2,0)"
+Balalaie et al. (2016),Industria,"Plataformas móviles (MBaaS). Backtory, servicio móvil on-premise",Informe de experiencia,En curso,"Media (3,0)"
+Nota: Calidad según los cinco criterios de la sección 2.7. HCE: historia clínica electrónica.

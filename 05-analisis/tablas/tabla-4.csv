@@ -1,0 +1,13 @@
+﻿Tabla 4. Resultados cuantitativos reportados por los estudios incluidos
+Estudio,Comparación,Resultado reportado
+Lin et al. (2026),"Monolito vs. microservicios, local y nube","Microservicios mejores con carga media y alta, y más aún con autoescalado; monolito algo mejor con carga baja"
+Yu et al. (2026),Prueba de concepto de la nueva arquitectura,100 % de integridad en 1.012 casos de prueba clínicos; throughput estable con alta concurrencia
+Eldenk y Çetin (2025),Incidentes 2020–2025 durante la descomposición,"107 incidentes (65 de severidad alta); pico de casi todas las categorías en 2022, el año de mayor descomposición"
+Bernsteiner et al. (2025),Monolito vs. componentes migrados,Mejor tiempo de respuesta y menor saturación de CPU; monolito al 100 % de CPU
+Seiger y Malburg (2025),Código antes vs. después,"ACD de 3,71 a 1,55 (−58 %*); código total +44 %; duplicación +20 %"
+Seo et al. (2024),Antes vs. después de CI/CD y optimización,Lead time −20 %; utilización de 70 % a 90 % con optimización por IA
+Aggarwal y Singh (2024),10 monolitos vs. 10 microservicios,Construcción y despliegue: ~7 s vs. ~260 s; latencia estable hasta 3.000 solicitudes/s
+Faustino et al. (2024),"Monolito, monolito modular y microservicios",Latencia 201 %–6.977 % mayor en microservicios; >50 % de entidades y 83 %–100 % de métodos modificados
+Huang et al. (2023),"Prueba de estrés, 50–200 activaciones","100 % de éxito en microservicios vs. 42 %–10,5 % en el monolito; Istio +7 % de tiempo de respuesta"
+da Silva et al. (2022),"Deuda técnica y uso, antes vs. después",Esfuerzo de deuda de 267 a 48 días (−82 %*); +116 % usuarios y +496 % solicitudes
+Nota: * Cambio porcentual calculado por los autores de esta revisión a partir de los valores del estudio.

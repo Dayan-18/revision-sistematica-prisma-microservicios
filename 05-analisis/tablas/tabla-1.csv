@@ -1,0 +1,8 @@
+﻿Tabla 1. Criterios de inclusión y exclusión
+Criterio,Inclusión,Exclusión (código)
+Tipo de documento,Artículo de revista o ponencia de congreso,"Libros, tesis, literatura gris"
+Periodo e idioma,2014–2026; inglés o español,Fuera de rango u otro idioma
+Tema,"Migración, refactorización o descomposición de un sistema monolítico o legado hacia microservicios",Microservicios sin migración (E1); otro dominio (E6)
+Evidencia,"Migración de un sistema real, o experiencia de profesionales que migraron, con resultados o desafíos documentados",Sin evidencia empírica (E2); método evaluado solo con aplicaciones de referencia (E3)
+Tipo de estudio,Estudio primario,Revisión o estudio secundario (E4)
+Acceso,Texto completo disponible,Texto completo no recuperado (E5)

@@ -1,0 +1,10 @@
+﻿Tabla 5. Categorías de desafíos y estudios que las reportan
+Categoría,Nº,Estudios
+"Esfuerzo, costo y duplicación de código",7,"Bernsteiner et al., 2025; Faustino et al., 2024; Seiger y Malburg, 2025; Stranner et al., 2020; da Silva et al., 2019; Nogueira et al., 2024; Seo et al., 2024"
+Descomposición: encontrar el corte de servicios y desenredar dependencias,6,"Fritzsch et al., 2019; Fritzsch et al., 2023; da Silva et al., 2019; Stranner et al., 2020; Lin et al., 2026; Faustino et al., 2024"
+"Datos: lógica en la BD, BD compartida, consistencia y migración de datos",6,"Yu et al., 2026; Eldenk y Çetin, 2025; Nogueira et al., 2024; Faustino et al., 2024; Stranner et al., 2020; da Silva et al., 2022"
+"Habilidades, experiencia y contratación",4,"Fritzsch et al., 2019; Balalaie et al., 2016; Lin et al., 2026; Stranner et al., 2020"
+"Organización, equipos y cultura",4,"Fritzsch et al., 2019; Fritzsch et al., 2023; da Silva et al., 2022; Auer et al., 2021"
+"Operación: pruebas, monitorización, despliegue y contratos entre servicios",4,"Nogueira et al., 2024; Balalaie et al., 2016; Mazzara et al., 2021; Eldenk y Çetin, 2025"
+Sobrecarga de rendimiento por comunicación remota,3,"Faustino et al., 2024; Huang et al., 2023; Lin et al., 2026"
+Falta de medición antes de migrar,1,"Auer et al., 2021"

@@ -1,0 +1,10 @@
+﻿Tabla 3. Atributos medidos cuantitativamente y estudios que los miden
+Atributo,Métricas usadas,Estudios
+"Rendimiento (tiempo de respuesta, latencia, throughput)","Tiempo de respuesta, latencia por funcionalidad, throughput","Lin et al., 2026; Yu et al., 2026; Bernsteiner et al., 2025; Aggarwal y Singh, 2024; Faustino et al., 2024; Huang et al., 2023"
+Uso de recursos y costo,"Uso de CPU, utilización, gasto operativo, costo de la deuda técnica","Lin et al., 2026; Bernsteiner et al., 2025; Seo et al., 2024; da Silva et al., 2022"
+"Estabilidad y fiabilidad (tasa de éxito, incidentes, integridad)","Tasa de éxito de transacciones, nº y severidad de incidentes, integridad transaccional","Yu et al., 2026; Eldenk y Çetin, 2025; Huang et al., 2023"
+"Mantenibilidad y estructura del código (acoplamiento, deuda técnica, LoC)","Dependencia media entre componentes (ACD), LoC, duplicación, esfuerzo de deuda técnica","Seiger y Malburg, 2025; da Silva et al., 2022"
+Esfuerzo de migración (entidades y métodos modificados),% de entidades del dominio y de métodos modificados,"Faustino et al., 2024"
+"Entrega y despliegue (tiempo de build/deploy, lead time)","Tiempo de construcción y despliegue, lead time","Aggarwal y Singh, 2024; Seo et al., 2024"
+Capacidad de servicio (usuarios y solicitudes atendidas),Usuarios y solicitudes atendidas,"da Silva et al., 2022"
+"Nota: Estudios sin medición cuantitativa: percepciones (Auer et al., 2021; Fritzsch et al., 2019, 2023; Nogueira et al., 2024) y descripciones cualitativas (Balalaie et al., 2016; da Silva et al., 2019; Mazzara et al., 2021; Stranner et al., 2020; Zirkelbach et al., 2018)."
