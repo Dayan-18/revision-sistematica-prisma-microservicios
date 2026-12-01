@@ -1,0 +1,304 @@
+[
+  {
+    "key": "abgaz2023",
+    "doi": "10.1109/TSE.2023.3287297",
+    "title": "Decomposition of monolith applications into microservices architectures: A systematic review",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "aggarwal2024",
+    "doi": "10.12928/TELKOMNIKA.v22i4.25655",
+    "title": "Migration aspects from monolith to distributed systems using software code build and deployment time and latency perspective",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "auer2021",
+    "doi": "10.1016/j.infsof.2021.106600",
+    "title": "From monolithic systems to microservices: An assessment framework",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "balalaie2016",
+    "doi": "10.1007/978-3-319-33313-7_15",
+    "title": "Migrating to Cloud-Native architectures Using Microservices: An experience report",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "bernsteiner2025",
+    "doi": "",
+    "title": "Performance comparison between a monolithic and a microservice application",
+    "status": "verified",
+    "problems": [],
+    "suggestion": {
+      "doi": "",
+      "title": "Performance Comparison Between a Monolithic and a Microservice Application",
+      "year": 2025,
+      "first_author": "bernsteiner",
+      "notices": []
+    }
+  },
+  {
+    "key": "brereton2007",
+    "doi": "10.1016/j.jss.2006.07.009",
+    "title": "Lessons from applying the systematic literature review process within the software engineering domain",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "dragoni2017",
+    "doi": "10.1007/978-3-319-67425-4_12",
+    "title": "Microservices: Yesterday, today, and tomorrow",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "dyba2008",
+    "doi": "10.1016/j.infsof.2008.01.006",
+    "title": "Empirical studies of agile software development: A systematic review",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "eldenk2025",
+    "doi": "10.1145/3756681.3757005",
+    "title": "Incidents during microservice decomposition: A case study",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "faustino2024",
+    "doi": "10.1016/j.peva.2024.102411",
+    "title": "Stepwise migration of a monolith to a microservice architecture: Performance and migration effort evaluation",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "fritzsch2019",
+    "doi": "10.1109/ICSME.2019.00081",
+    "title": "Microservices migration in industry: Intentions, strategies, and challenges",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "fritzsch2023",
+    "doi": "10.1002/spe.3169",
+    "title": "Adopting microservices and DevOps in the cyber‐physical systems domain: A rapid review and case study",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "habib2024",
+    "doi": "10.1109/ACCESS.2024.3504848",
+    "title": "Architecture migration from monolithic to microservices: Developing readiness criteria",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "hasan2023",
+    "doi": "10.1016/j.jss.2023.111702",
+    "title": "Legacy systems to cloud migration: A review from the architectural perspective",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "hassan2024",
+    "doi": "10.14569/IJACSA.2024.0151013",
+    "title": "Migrating from monolithic to microservice architectures: A systematic literature review",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "huang2023",
+    "doi": "10.3390/electronics12112406",
+    "title": "Evaluation of a smart intercom microservice system based on the cloud of things",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "kitchenham2007",
+    "doi": "",
+    "title": "Guidelines for performing systematic literature reviews in software engineering",
+    "status": "not-found",
+    "problems": [
+      "no matching record in Crossref, OpenAlex or arXiv (possible fabricated or grey-literature reference)"
+    ],
+    "suggestion": null
+  },
+  {
+    "key": "krause2020",
+    "doi": "10.1109/ICSA-C50368.2020.00011",
+    "title": "Microservice decomposition via static and dynamic analysis of the monolith",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "lin2026",
+    "doi": "10.3233/ATDE260462",
+    "title": "Microservices architecture in environmental modelling: Potential and feasibility",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "mazzara2021",
+    "doi": "10.1109/TSC.2018.2889087",
+    "title": "Microservices: Migration of a mission critical system",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "muraca2023",
+    "doi": "",
+    "title": "Migration from monolithic applications to microservices: A systematic literature mapping on approaches, challenges, and anti-patterns",
+    "status": "verified",
+    "problems": [],
+    "suggestion": {
+      "doi": "",
+      "title": "Migration from Monolithic Applications to Microservices: A Systematic Literature Mapping on Approaches, Challenges, and Anti-patterns",
+      "year": 2023,
+      "first_author": "muraca",
+      "notices": []
+    }
+  },
+  {
+    "key": "nogueira2024",
+    "doi": "10.1109/ICSME58944.2024.00080",
+    "title": "Insights on microservice architecture through the eyes of industry practitioners",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "oumoussa2024",
+    "doi": "10.1109/ACCESS.2024.3365079",
+    "title": "Evolution of microservices identification in monolith decomposition: A systematic review",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "page2021",
+    "doi": "10.1136/bmj.n71",
+    "title": "The PRISMA 2020 statement: An updated guideline for reporting systematic reviews",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "ponce2019",
+    "doi": "10.1109/SCCC49216.2019.8966423",
+    "title": "Migrating from monolithic architecture to microservices: A rapid review",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "saloran2025",
+    "doi": "10.1109/ICTS67612.2025.11369715",
+    "title": "Challenges and mitigation strategies in migrating from monolithic systems to microservices: A systematic literature review",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "seiger2025",
+    "doi": "10.1007/978-3-031-79059-1_13",
+    "title": "Revision of a Smart factory software architecture from Monolith to Microservices",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "seo2024",
+    "doi": "10.3390/su16125095",
+    "title": "Empowering sustainable industrial and service systems through AI-enhanced cloud resource optimization",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "dasilva2019",
+    "doi": "10.5220/0007618400370047",
+    "title": "Towards a roadmap for the migration of legacy software systems to a microservice based architecture",
+    "status": "mismatch",
+    "problems": [
+      "first author 'da silva' but record says 's da silva'"
+    ],
+    "suggestion": null
+  },
+  {
+    "key": "dasilva2022",
+    "doi": "10.1007/s11761-021-00329-x",
+    "title": "SPReaD: Service-oriented process for reengineering and DevOps",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "stranner2020",
+    "doi": "10.5220/0009564604980505",
+    "title": "Microservice decompositon: A case study of a large industrial software migration in the automotive industry",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "vacacela2026",
+    "doi": "10.33333/rp.vol57n1.10",
+    "title": "Migration strategies from monolithic applications to Cloud-Native applications: A systematic review",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "velepucha2021",
+    "doi": "10.1109/ICI2ST51859.2021.00027",
+    "title": "Monoliths to microservices - migration problems and challenges: A SMS",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "yu2026",
+    "doi": "10.4258/hir.2026.32.2.145",
+    "title": "Transferable migration framework derived from a large-scale tertiary hospital EHR system",
+    "status": "verified",
+    "problems": [],
+    "suggestion": null
+  },
+  {
+    "key": "zirkelbach2018",
+    "doi": "",
+    "title": "On the modernization of ExplorViz towards a microservice architecture",
+    "status": "verified",
+    "problems": [],
+    "suggestion": {
+      "doi": "",
+      "title": "On the Modernization of ExplorViz towards a Microservice Architecture",
+      "year": 2018,
+      "first_author": "zirkelbach",
+      "notices": []
+    }
+  }
+]
